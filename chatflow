@@ -1,0 +1,82 @@
+{
+  "project_title": "RAG Chatbot using Flowise",
+  "overview": "This project implements a Retrieval-Augmented Generation (RAG) Chatbot using Flowise. It answers user queries based on custom documents by combining document retrieval with large language model responses. It enables conversational Q&A with context awareness.",
+  
+  "features": [
+    "Upload and process documents (PDF, text, etc.)",
+    "Automatic text chunking",
+    "Embedding generation using Google Gemini",
+    "In-memory vector storage",
+    "Conversational AI using Mistral model",
+    "Chat memory for context awareness",
+    "Document-based question answering"
+  ],
+
+  "architecture": {
+    "document_loading": "Files are uploaded using File Loader node",
+    "text_splitting": "Documents are split using Recursive Character Text Splitter",
+    "embedding_generation": "Text converted into embeddings using Google Gemini",
+    "vector_storage": "Stored in In-Memory Vector Store",
+    "retriever": "Fetches relevant document chunks",
+    "llm_response": "Mistral AI generates answers",
+    "conversational_chain": "Maintains chat history"
+  },
+
+  "components_used": [
+    "File Loader",
+    "Recursive Character Text Splitter",
+    "Google Gemini Embeddings",
+    "In-Memory Vector Store",
+    "Mistral AI Chat Model",
+    "Buffer Memory",
+    "Conversational Retrieval QA Chain"
+  ],
+
+  "how_it_works": [
+    "Upload document",
+    "Split into chunks",
+    "Convert chunks into embeddings",
+    "Store embeddings",
+    "Retrieve relevant data on query",
+    "Generate answer based on context",
+    "If no data found, respond: 'Hmm, I'm not sure.'"
+  ],
+
+  "requirements": {
+    "software": "Flowise",
+    "api_keys": [
+      "Google Generative AI",
+      "Mistral AI"
+    ]
+  },
+
+  "setup_instructions": [
+    "Import Chatflow JSON into Flowise",
+    "Configure API credentials",
+    "Upload documents",
+    "Run chatbot"
+  ],
+
+  "use_cases": [
+    "Document-based Q&A",
+    "Knowledge assistants",
+    "Educational chatbots",
+    "Customer support automation"
+  ],
+
+  "limitations": [
+    "In-memory storage (not persistent)",
+    "Depends on document quality",
+    "Cannot answer outside context"
+  ],
+
+  "future_improvements": [
+    "Add persistent database (Pinecone, FAISS)",
+    "Improve UI/UX",
+    "Multi-document support",
+    "Advanced filtering"
+  ],
+
+  "author": "AI/ML Learning Project using Flowise and RAG",
+  "license": "Educational Use Only"
+}
